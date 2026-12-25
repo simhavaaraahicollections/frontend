@@ -1,0 +1,41 @@
+.star-rating {
+  display: inline-flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.star-rating-small {
+  font-size: 16px;
+}
+
+.star-rating-medium {
+  font-size: 24px;
+}
+
+.star-rating-large {
+  font-size: 32px;
+}
+
+.star {
+  color: #ddd;
+  cursor: default;
+  transition: color 0.2s ease;
+  user-select: none;
+}
+
+.star.filled {
+  color: #ffc107;
+}
+
+.star.interactive {
+  cursor: pointer;
+}
+
+.star.interactive:hover {
+  color: #ffca28;
+  transform: scale(1.1);
+}
+
+.star-rating:hover .star.interactive {
+  color: #ffca28;
+}
